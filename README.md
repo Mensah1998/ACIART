@@ -1,5 +1,4 @@
-Below is a **README.md** you can use for your GitHub repository containing `BlockLetters.py`.
-Feel free to copy-paste and edit as needed.
+
 
 ---
 
